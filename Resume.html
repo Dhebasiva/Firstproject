@@ -1,49 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Dhebatharshini S - Resume</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional resume for Dhebatharshini S, Cloud Tech Support Associate">
+  <title>Dhebatharshini S | Cloud Tech Support Associate</title>
+  <style>
+    :root {
+      --navy: #17324d;
+      --blue: #2874a6;
+      --text: #253746;
+      --muted: #5d6d7e;
+      --background: #eef3f7;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: "Segoe UI", Arial, sans-serif;
+      line-height: 1.55;
+    }
+
+    .resume {
+      width: min(900px, calc(100% - 40px));
+      margin: 36px auto;
+      background: #fff;
+      padding: 48px 56px;
+      box-shadow: 0 8px 30px rgba(23, 50, 77, 0.12);
+    }
+
+    header {
+      border-bottom: 3px solid var(--navy);
+      padding-bottom: 20px;
+      margin-bottom: 26px;
+    }
+
+    h1 {
+      margin: 0 0 4px;
+      color: var(--navy);
+      font-size: 34px;
+      line-height: 1.15;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .title {
+      margin: 0 0 12px;
+      color: var(--blue);
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .contact {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .contact a {
+      color: var(--blue);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .contact a:hover { text-decoration: underline; }
+
+    h2 {
+      margin: 28px 0 12px;
+      color: var(--navy);
+      font-size: 17px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      margin: 0;
+      color: var(--text);
+      font-size: 16px;
+    }
+
+    p { margin: 6px 0 12px; }
+
+    ul {
+      margin: 8px 0 18px;
+      padding-left: 20px;
+    }
+
+    li { margin-bottom: 6px; }
+
+    .role {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 20px;
+      margin-top: 14px;
+    }
+
+    .role span:last-child {
+      flex: 0 0 auto;
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .company {
+      margin: 2px 0 4px;
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    .skills {
+      display: grid;
+      grid-template-columns: 150px 1fr;
+      gap: 8px 16px;
+    }
+
+    .skills strong { color: var(--navy); }
+
+    @media (max-width: 650px) {
+      .resume {
+        width: 100%;
+        margin: 0;
+        padding: 32px 24px;
+        box-shadow: none;
+      }
+
+      h1 { font-size: 28px; }
+
+      .role {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 2px;
+      }
+
+      .skills { grid-template-columns: 1fr; }
+    }
+
+    @media print {
+      body { background: #fff; }
+
+      .resume {
+        width: 100%;
+        margin: 0;
+        padding: 32px;
+        box-shadow: none;
+      }
+
+      a { color: inherit; }
+    }
+  </style>
 </head>
 <body>
-  <h1>DHEBATHARSHINI S</h1>
-  <p class="contact">+91-8667672429 | dhebatharshini@gmail.com | <a href="YOUR-LINKEDIN-URL">LinkedIn profile</a></p>
+  <main class="resume">
+    <header>
+      <h1>Dhebatharshini S</h1>
+      <p class="title">Cloud Tech Support Associate</p>
+      <p class="contact">
+        <span>+91-8667672429</span>
+        <a href="mailto:dhebatharshini@gmail.com">dhebatharshini@gmail.com</a>
+        <a href="https://github.com/Dhebasiva" target="_blank" rel="noopener noreferrer">GitHub: Dhebasiva</a>
+      </p>
+    </header>
 
-  <h2>Professional Summary</h2>
-  <p>Cloud Tech Support Associate with 4+ years of experience in incident management and enterprise IT support
-across Windows, Mac, and Linux environments. Skilled in Major Incident Management (P1/P2), alert monitoring
-with BigPanda, root cause analysis, and cross-functional escalation to restore services with minimal user
-downtime. Proficient in ServiceNow, Jira, BMC Remedy, Active Directory, Azure AD, Intune, AWS VDI, and
-VMware vSphere. Experienced in providing global 24/7 support through chat, email, phone, and onsite
-channels while consistently meeting SLA targets and maintaining high customer satisfaction.</p>
+    <section>
+      <h2>Professional Summary</h2>
+      <p>
+        Cloud Tech Support Associate with 4+ years of experience in incident management and enterprise IT support
+        across Windows, macOS, and Linux environments. Experienced in Major Incident Management, alert monitoring,
+        root cause analysis, and cross-functional escalation to restore services with minimal disruption. Skilled in
+        ServiceNow, Jira, BMC Remedy, Active Directory, Azure AD, Intune, AWS VDI, VMware vSphere, and global 24/7
+        support delivery with a strong focus on SLA performance and customer satisfaction.
+      </p>
+    </section>
 
-  <h2>Experience</h2>
-  <h4>Accenture</h4>
-  <div class="job"><span>Cloud Tech Support Associate, Accenture</span><span>August 2024 - Present</span></div>
-  <ul>
-    <li>Resolve 25+ tickets daily while meeting SLA targets.</li>
-    <li>Lead P1/P2 Major Incident Management bridge calls.</li>
-    <li>Initiate and lead Major Incident Management (MIM) bridge calls for P1/P2 incidents, coordinating network,
-server, cloud, and application teams to drive quick troubleshooting, escalate to the right resolver groups,
-and restore services with minimal user downtime.</li>
-    <li>Monitor and validate alerts in BigPanda, provide timely updates to users and stakeholders until resolution,
-maintain incident records in ServiceNow, and support root cause analysis (RCA) and post-incident reviews
-(PIR) to prevent recurring incidents.</li>
-  </ul>
+    <section>
+      <h2>Professional Experience</h2>
 
-  <h4>Wipro</h4>
-  <div class="job"><span>ServiceDesk Engineer L2 , Wipro</span><span>May 2022- Aug 2024</span></div>
-  <ul>
-    <li>User Onboarding & IAM: Managed onboarding, access provisioning, Distribution Lists, Shared Mailboxes,
-and IAM permissions in compliance with organizational security policies.</li>
-    <li>Microsoft Intune Administration: Administered MDM/MAM for corporate and BYOD devices, including
-policy enforcement, remote access, and compliance monitoring.</li>
-    <li>Initiate and lead Major Incident Management (MIM) bridge calls for P1/P2 incidents, coordinating network,
-server, cloud, and application teams to drive quick troubleshooting, escalate to the right resolver groups,
-and restore services with minimal user downtime.</li>
-    <li>MServiceNow ITSM: Handled incidents, service requests, catalog tasks, and request fulfilment; actively
-participated in Major Incident Management (MIM) with proper escalation and communication..</li>
-  </ul>
-  
-  <h2>Education</h2>
-  <p>Bachelor of Computer Science, DR.SNS Rajalakshmi College of Arts and Science, 2020 (CGPA 8.2)</p>
+      <div class="role">
+        <h3>Cloud Tech Support Associate</h3>
+        <span>August 2024 - Present</span>
+      </div>
+      <p class="company">Accenture</p>
+      <ul>
+        <li>Resolve 25+ support tickets per day while meeting service-level targets.</li>
+        <li>Lead P1/P2 Major Incident Management bridge calls and coordinate network, server, cloud, and application teams.</li>
+        <li>Monitor and validate BigPanda alerts, provide timely stakeholder updates, and maintain accurate incident records in ServiceNow.</li>
+        <li>Support root cause analysis and post-incident reviews to identify corrective actions and prevent recurring incidents.</li>
+      </ul>
+
+      <div class="role">
+        <h3>Service Desk Engineer L2</h3>
+        <span>May 2022 - August 2024</span>
+      </div>
+      <p class="company">Wipro</p>
+      <ul>
+        <li>Managed user onboarding and access provisioning, including distribution lists, shared mailboxes, and IAM permissions.</li>
+        <li>Administered Microsoft Intune MDM/MAM policies for corporate and BYOD devices, including compliance monitoring and remote support.</li>
+        <li>Handled incidents, service requests, catalog tasks, and request fulfillment in ServiceNow ITSM.</li>
+        <li>Participated in Major Incident Management with effective escalation, troubleshooting coordination, and clear stakeholder communication.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <div class="skills">
+        <strong>Incident Management</strong>
+        <span>P1/P2 response, SLA management, escalation, RCA, PIR, bridge calls</span>
+
+        <strong>IT Service Tools</strong>
+        <span>ServiceNow, Jira, BMC Remedy, BigPanda</span>
+
+        <strong>Systems &amp; Security</strong>
+        <span>Windows, macOS, Linux, Active Directory, Azure AD, Intune, IAM</span>
+
+        <strong>Infrastructure</strong>
+        <span>AWS VDI, VMware vSphere, endpoint management</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <p><strong>Bachelor of Computer Science</strong><br>
+        Dr. SNS Rajalakshmi College of Arts and Science | 2020 | CGPA: 8.2</p>
+    </section>
+  </main>
 </body>
 </html>
